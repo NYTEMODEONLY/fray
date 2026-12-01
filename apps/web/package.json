@@ -85,7 +85,7 @@
         "linkify-string": "4.3.2",
         "linkifyjs": "4.3.2",
         "lodash": "npm:lodash-es@^4.17.21",
-        "maplibre-gl": "^5.0.0",
+        "maplibre-gl": "^5.24.1",
         "matrix-encrypt-attachment": "^1.0.3",
         "matrix-js-sdk": "github:matrix-org/matrix-js-sdk#develop",
         "matrix-widget-api": "^1.16.1",
